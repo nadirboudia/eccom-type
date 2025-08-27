@@ -46,7 +46,7 @@ function Header() {
                 </Link>
                 
                 <Link
-                to=':/categories'
+                to='/categories'
                   className="text-gray-800 text-sm font-semibold hover:text-purple-600"
                 >
                   Categories
