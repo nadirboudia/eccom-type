@@ -1,5 +1,5 @@
 import HeaderBasket from "./HeaderBasket/HeaderBasket";
 import Category from "./Category/Category";
-import Product from "./Product/Prodcuts";
+import Product from "./Product/Products";
 
 export { HeaderBasket, Product, Category };

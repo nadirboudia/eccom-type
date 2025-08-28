@@ -1,6 +1,8 @@
 .category {
   width: 180px;
-  height: 180px;
+  margin-top: 10px;
+  margin: auto;
+    
 }
 
 .categoryImg {
@@ -14,6 +16,7 @@
 
 .categoryTitle {
   text-align: center;
-  font-size: 14px;
+  font-weight: 600;
+  font-size: 17px;
   margin-top: 10px;
 }

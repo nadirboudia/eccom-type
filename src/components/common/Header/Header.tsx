@@ -4,9 +4,9 @@ import { useState } from "react";
 function Header() {
   const [isOpen, setIsOpen] = useState(false);
   return (
-    <header className="h-full w-full ">
+    <header className=" ">
       <div className=" flex gap-4 p-7 w-full  justify-center">
-        <span className="  h-full  text-black   font-bold text-3xl flex  py-2 ">
+        <span className="    text-black   font-bold text-3xl flex  py-2 ">
           Our
         </span>{" "}
         <span className="h-full bg-purple-600 text-white p-3 rounded font-bold text-2xl ">
@@ -14,9 +14,9 @@ function Header() {
         </span>
       </div>
 
-      <div className="bg-gray-100 font-sans w-full min-h-screen m-0">
-        <div className="bg-white shadow">
-          <div className="container mx-auto px-4">
+      <div className=" font-sans w-full h-full">
+        <div className="bg-white shadow ">
+          <div className="container mx-auto mb-10 px-4">
             <div className="flex items-center justify-around py-4">
               <div>
                 <svg
